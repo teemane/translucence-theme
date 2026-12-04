@@ -6618,3 +6618,9 @@ body,
 }
 
 /*# sourceMappingURL=main.css.map */
+/* TEST: remove outer panel border/outline */
+.appMount_gEkNtR,
+.layers_QbT-Jy {
+  border: none !important;
+  outline: none !important;
+}
