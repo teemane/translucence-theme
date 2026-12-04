@@ -1365,6 +1365,7 @@ body,
 .bd-search-wrapper:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 .bd-search-wrapper .bd-search {
   color: var(--input-text-color);
@@ -2376,6 +2377,7 @@ body,
 .wrapper_UcGqzv:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 .wrapper_UcGqzv .input_0PLWhS {
   background-color: transparent;
@@ -2800,6 +2802,7 @@ body,
 .container_lWGdzI .container__33507:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 
 /*
@@ -3694,6 +3697,7 @@ body,
 .quickswitcher_a1DYes .input_a1DYes:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 .quickswitcher_a1DYes .scroller_a1DYes {
   margin-block-start: 0;
@@ -4598,6 +4602,7 @@ body,
 .searchBar_rfDq2B:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 
 .result_H8nOze {
@@ -5450,6 +5455,7 @@ body,
 .stepperContainer_QSBA8Q:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 .stepperContainer_QSBA8Q .stepper_QSBA8Q {
   border-radius: var(--input-radius);
@@ -5982,6 +5988,7 @@ body,
 .game_kQPUsd .gameNameInput_kQPUsd:hover:has(input:focus, textarea:focus), .game_kQPUsd .gameNameInput_kQPUsd:focus:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus));
   outline: none !important;
+  box-shadow: none !important;
 }
 .game_kQPUsd .lastPlayed_kQPUsd {
   color: var(--text-muted);
@@ -6231,6 +6238,7 @@ body,
 .keybindInput_0PgvPQ:has(input:focus, textarea:focus) {
   background-color: rgba(var(--textarea-color), var(--textarea-alpha-focus)) !important;
   outline: none !important;
+  box-shadow: none !important;
 }
 
 /*
@@ -6624,4 +6632,5 @@ body,
 .layers_QbT-Jy {
   border: none !important;
   outline: none !important;
+  box-shadow: none !important;
 }
